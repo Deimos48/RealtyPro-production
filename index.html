@@ -1,0 +1,212 @@
+﻿<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>РеалтиПро - маркетплейс недвижимости</title>
+    <script type="module" crossorigin src="/assets/index-DPS8vNva.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-BM6QMc7i.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#" aria-label="РеалтиПро">
+          <span class="brand-icon" aria-hidden="true">⌂</span>
+          <span>РеалтиПро</span>
+        </a>
+
+        <button class="nav-toggle" type="button" aria-label="Открыть меню" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="main-nav" aria-label="Основная навигация">
+          <a href="#properties">Объекты</a>
+          <a href="#about">О нас</a>
+          <a href="#contact">Контакты</a>
+        </nav>
+
+        <div class="header-actions">
+          <a class="phone-link" href="tel:+74951234567">+7 (495) 123-45-67</a>
+          <button class="button button-primary" type="button" id="auth-open-button">Войти</button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container">
+          <div class="hero-copy">
+            <h1>Найдите свой идеальный дом</h1>
+            <p>Более 5000 объектов недвижимости в Москве и области</p>
+          </div>
+
+          <form class="search-panel" id="search-form">
+            <div class="field">
+              <label for="property-type">Тип недвижимости</label>
+              <select id="property-type" name="type">
+                <option value="all">Все типы</option>
+                <option value="Квартира">Квартира</option>
+                <option value="Студия">Студия</option>
+                <option value="Пентхаус">Пентхаус</option>
+                <option value="Апартаменты">Апартаменты</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="price-range">Цена</label>
+              <select id="price-range" name="price">
+                <option value="all">Любая</option>
+                <option value="low">До 10 млн ₽</option>
+                <option value="medium">10-20 млн ₽</option>
+                <option value="high">От 20 млн ₽</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="rooms">Количество комнат</label>
+              <select id="rooms" name="rooms">
+                <option value="all">Любое</option>
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3+</option>
+              </select>
+            </div>
+
+            <div class="search-actions">
+              <button class="button button-primary" type="submit">Найти</button>
+              <button class="button button-muted" type="reset" aria-label="Сбросить фильтры">Сброс</button>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <section class="features" aria-label="Преимущества">
+        <div class="container feature-grid">
+          <article class="feature">
+            <span class="feature-icon" aria-hidden="true">✓</span>
+            <h2>Безопасность сделки</h2>
+            <p>Юридическая проверка каждого объекта</p>
+          </article>
+          <article class="feature">
+            <span class="feature-icon" aria-hidden="true">▦</span>
+            <h2>5000+ объектов</h2>
+            <p>Большой выбор недвижимости</p>
+          </article>
+          <article class="feature">
+            <span class="feature-icon" aria-hidden="true">↗</span>
+            <h2>Лучшие цены</h2>
+            <p>Актуальные предложения рынка</p>
+          </article>
+          <article class="feature">
+            <span class="feature-icon" aria-hidden="true">👥</span>
+            <h2>Профессионалы</h2>
+            <p>Опытные агенты помогут вам</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section section-muted" id="properties">
+        <div class="container">
+          <div class="section-heading">
+            <h2>Популярные предложения</h2>
+            <p>Подобрали для вас лучшие объекты недвижимости</p>
+          </div>
+
+          <div class="property-grid" id="property-list"></div>
+          <p class="empty-state" id="empty-state" hidden>По выбранным фильтрам ничего не найдено.</p>
+
+          <div class="centered">
+            <button class="button button-primary button-large" type="button" id="show-all">Показать все объекты</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="about">
+        <div class="container about-layout">
+          <div>
+            <h2>Почему выбирают нас?</h2>
+            <p>
+              Мы - ведущий маркетплейс недвижимости с 15-летним опытом работы на рынке.
+              Наша миссия - помочь каждому найти идеальное жилье и сделать процесс покупки
+              максимально простым и безопасным.
+            </p>
+            <ul class="check-list">
+              <li>Проверенные объекты с чистой юридической историей</li>
+              <li>Прозрачные условия сотрудничества без скрытых комиссий</li>
+              <li>Поддержка на всех этапах сделки от просмотра до вселения</li>
+            </ul>
+          </div>
+
+          <div class="stats-grid" aria-label="Статистика">
+            <div class="stat"><strong>5000+</strong><span>Объектов</span></div>
+            <div class="stat"><strong>15</strong><span>Лет на рынке</span></div>
+            <div class="stat"><strong>10000+</strong><span>Довольных клиентов</span></div>
+            <div class="stat"><strong>98%</strong><span>Успешных сделок</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-muted" id="contact">
+        <div class="container">
+          <div class="section-heading">
+            <h2>Свяжитесь с нами</h2>
+            <p>Готовы помочь вам найти идеальную недвижимость</p>
+          </div>
+          <div class="contact-grid">
+            <article class="contact-card">
+              <span class="feature-icon" aria-hidden="true">☎</span>
+              <h3>Телефон</h3>
+              <p>+7 (495) 123-45-67</p>
+              <p>Ежедневно 9:00 - 21:00</p>
+            </article>
+            <article class="contact-card">
+              <span class="feature-icon" aria-hidden="true">@</span>
+              <h3>Email</h3>
+              <p>info@realtypro.ru</p>
+              <p>support@realtypro.ru</p>
+            </article>
+            <article class="contact-card">
+              <span class="feature-icon" aria-hidden="true">⌖</span>
+              <h3>Адрес</h3>
+              <p>Москва, ул. Тверская, д. 1</p>
+              <p>БЦ "Центральный"</p>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <a class="brand footer-brand" href="#">
+            <span class="brand-icon" aria-hidden="true">⌂</span>
+            <span>РеалтиПро</span>
+          </a>
+          <p>Ваш надежный партнер в мире недвижимости</p>
+        </div>
+        <div>
+          <h3>Компания</h3>
+          <a href="#about">О нас</a>
+          <a href="#contact">Контакты</a>
+          <a href="#">Новости</a>
+        </div>
+        <div>
+          <h3>Услуги</h3>
+          <a href="#properties">Купить квартиру</a>
+          <a href="#">Продать квартиру</a>
+          <a href="#">Ипотека</a>
+        </div>
+        <div>
+          <h3>Поддержка</h3>
+          <a href="#">FAQ</a>
+          <a href="#">Помощь</a>
+          <a href="#">Политика конфиденциальности</a>
+        </div>
+      </div>
+      <p class="copyright">© 2026 РеалтиПро. Все права защищены.</p>
+    </footer>
+  </body>
+</html>
